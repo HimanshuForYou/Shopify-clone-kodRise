@@ -1,10 +1,10 @@
 // Support service sliding effect (mobile/tablet arrows)
 const track = document.querySelector('.support-service');
 document.querySelector('.left-arrow').addEventListener('click', () => {
-    track.scrollBy({ left: -240, behavior: 'smooth' });
+    track.scrollBy({ left: -300, behavior: 'smooth' });
 });
 document.querySelector('.right-arrow').addEventListener('click', () => {
-    track.scrollBy({ left: 240, behavior: 'smooth' });
+    track.scrollBy({ left: 300, behavior: 'smooth' });
 });
 
 // Hero section image + text + progress togglers sync

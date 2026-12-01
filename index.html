@@ -12,47 +12,105 @@
 </head>
 <body>
     <!-- header  -->
+    <input type="checkbox" id="mobile-menu-toggle" class="menu-toggle-checkbox" aria-hidden="true">
+
+    <!-- header -->
     <header class="header">
         <div class="header-top">
-            <div class="logo"> <img src="images/logo/logo.png"> </div>
+        
+            <label for="mobile-menu-toggle" class="hamburger-btn" aria-label="Toggle menu">
+                <!-- 3-line Hamburger Icon -->
+                <svg class="icon-open" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                    <line x1="3" y1="6" x2="21" y2="6"></line>
+                    <line x1="3" y1="12" x2="21" y2="12"></line>
+                    <line x1="3" y1="18" x2="21" y2="18"></line>
+                </svg>
+                <!-- X Close Icon (Shown when open) -->
+                <svg class="icon-close" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                    <line x1="18" y1="6" x2="6" y2="18"></line>
+                    <line x1="6" y1="6" x2="18" y2="18"></line>
+                </svg>
+            </label>
+
+            <div class="logo"> <img src="images/logo/logo.png" alt="Enterprise"> </div>
 
             <div class="search-bar"> 
-                    <select name="All" value="All" >
-                        <option>All</option>
-                        <option value="bike-computer">Bike computer</option>
-                        <option value="watch">Watch</option>
-                        <option value="dac-converter">DAC Converter</option>
-                        <option value="magic">Magic</option>
-                    </select>
-                    <input type="search" placeholder="Search here..." class="search-tag"/>
-                    <button type="button" class="mic-btn" aria-label="Voice search">
-                        <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" focusable="false" role="presentation" class="icon"><path fill="currentColor" d="M17.3 11c0 3-2.54 5.1-5.3 5.1S6.7 14 6.7 11H5c0 3.41 2.72 6.23 6 6.72V21h2v-3.28c3.28-.49 6-3.31 6-6.72m-8.2-6.1c0-.66.54-1.2 1.2-1.2.66 0 1.2.54 1.2 1.2l-.01 6.2c0 .66-.53 1.2-1.19 1.2-.66 0-1.2-.54-1.2-1.2M12 14a3 3 0 0 0 3-3V5a3 3 0 0 0-3-3 3 3 0 0 0-3 3v6a3 3 0 0 0 3 3Z"></path></svg>
-                    </button>
+                <select name="All" value="All">
+                    <option>All</option>
+                    <option value="bike-computer">Bike computer</option>
+                    <option value="watch">Watch</option>
+                    <option value="dac-converter">DAC Converter</option>
+                    <option value="magic">Magic</option>
+                </select>
+                <input type="search" placeholder="Search here..." class="search-tag"/>
+                <button type="button" class="mic-btn" aria-label="Voice search">
+                    <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" focusable="false" role="presentation" class="icon"><path fill="currentColor" d="M17.3 11c0 3-2.54 5.1-5.3 5.1S6.7 14 6.7 11H5c0 3.41 2.72 6.23 6 6.72V21h2v-3.28c3.28-.49 6-3.31 6-6.72m-8.2-6.1c0-.66.54-1.2 1.2-1.2.66 0 1.2.54 1.2 1.2l-.01 6.2c0 .66-.53 1.2-1.19 1.2-.66 0-1.2-.54-1.2-1.2M12 14a3 3 0 0 0 3-3V5a3 3 0 0 0-3-3 3 3 0 0 0-3 3v6a3 3 0 0 0 3 3Z"></path></svg>
+                </button>
             </div>
+
             <div class="header-icon">
                 <a><svg width="34" height="34" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" role="presentation" class="icon"><path d="M12 2a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 1.429a3.571 3.571 0 1 0 0 7.142 3.571 3.571 0 0 0 0-7.142zm0 10c2.558 0 5.114.471 7.664 1.411A3.571 3.571 0 0 1 22 18.19v3.096c0 .394-.32.714-.714.714H2.714A.714.714 0 0 1 2 21.286V18.19c0-1.495.933-2.833 2.336-3.35 2.55-.94 5.106-1.411 7.664-1.411zm0 1.428c-2.387 0-4.775.44-7.17 1.324a2.143 2.143 0 0 0-1.401 2.01v2.38H20.57v-2.38c0-.898-.56-1.7-1.401-2.01-2.395-.885-4.783-1.324-7.17-1.324z"></path></svg></a> 
                 <a><svg width="34" height="34" viewBox="0 0 21 19" fill="currentColor" aria-hidden="true" focusable="false" role="presentation" class="icon"><path d="M10 6.25V.5h1.5v5.75H21l-3.818 12H3.818L0 6.25h10Zm-7.949 1.5 2.864 9h11.17l2.864-9H2.05h.001Z"></path></svg></a>
             </div>     
         </div>
-        <!-- bottom-header -->
+
+        <!-- bottom-header (Desktop) -->
         <div class="header-bottom">
             <nav class="nav-links">
-            <ul class="header-list">
-                <li><a href="#">Shop <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false" role="presentation" class="icon"><path d="M20 8.5 12.5 16 5 8.5" stroke="currentColor" stroke-width="1.5" fill="none"></path></svg></a></li>
-                <li><a href="#">Digital Cameras <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false" role="presentation" class="icon"><path d="M20 8.5 12.5 16 5 8.5" stroke="currentColor" stroke-width="1.5" fill="none"></path></svg></a></li>
-                <li><a href="#">Computing</a></li>
-                <li><a href="#">Presets <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false" role="presentation" class="icon"><path d="M20 8.5 12.5 16 5 8.5" stroke="currentColor" stroke-width="1.5" fill="none"></path></svg></a></li>
-                <li><a href="#">Theme Features</a></li>
-            </ul>
+                <ul class="header-list">
+                    <li><a href="#">Shop <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false" role="presentation" class="icon"><path d="M20 8.5 12.5 16 5 8.5" stroke="currentColor" stroke-width="1.5" fill="none"></path></svg></a></li>
+                    <li><a href="#">Digital Cameras <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false" role="presentation" class="icon"><path d="M20 8.5 12.5 16 5 8.5" stroke="currentColor" stroke-width="1.5" fill="none"></path></svg></a></li>
+                    <li><a href="#">Computing</a></li>
+                    <li><a href="#">Presets <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false" role="presentation" class="icon"><path d="M20 8.5 12.5 16 5 8.5" stroke="currentColor" stroke-width="1.5" fill="none"></path></svg></a></li>
+                    <li><a href="#">Theme Features</a></li>
+                </ul>
             </nav>
             <div class="header-right">
-                <a>Advice & Reviews</a>
+                <a>Advice &amp; Reviews</a>
                 <a>Gift Cards</a>
                 <button class="expert-btn"><i class="fa-solid fa-phone"></i> Expert Help</button>
             </div>
-            
         </div>
+
+        <!-- Mobile Dropdown Menu Panel (Drops down below the header bar) -->
+        <nav class="mobile-dropdown-menu" aria-label="Mobile Navigation">
+            <ul class="mobile-nav-list">
+                <li>
+                    <a href="#">
+                        <span>Shop</span>
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 5l7 7-7 7"/></svg>
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        <span>Digital Cameras</span>
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 5l7 7-7 7"/></svg>
+                    </a>
+                </li>
+                <li>
+                    <a href="#"><span>Computing</span></a>
+                </li>
+                <li>
+                    <a href="#">
+                        <span>Presets</span>
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 5l7 7-7 7"/></svg>
+                    </a>
+                </li>
+                <li>
+                    <a href="#"><span>Theme Features</span></a>
+                </li>
+            </ul>
+
+            <div class="mobile-menu-extra">
+                <a href="#">Advice &amp; Reviews</a>
+                <a href="#">Gift Cards</a>
+                <button type="button" class="expert-btn mobile-expert-pill">
+                    <i class="fa-solid fa-phone"></i> Expert help
+                </button>
+            </div>
+        </nav>
     </header>
+    
     <div>
         <!-- support services -->
         <div class="support-wrapper">
@@ -314,7 +372,7 @@
                     </div>
 
                     <!-- Card 2 -->
-                    <div class="product-card">
+                    <div class="product-card"> 
                         <div class="product-img-box">
                             <div class="product-badges">
                                 <span class="badge-tag tag-orange">Style Icon</span>
